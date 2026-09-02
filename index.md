@@ -12,17 +12,13 @@ banner:
 
 We are a group of three maritime historians who wish to provide a forum for emerging and new scholars of maritime history to meet and discuss ideas, share their research, and benefit from advice of senior researchers, maritime specialists, museum and archival researchers, and journal editors.
 
-We work in partnership with the [Maritime History Archive](https://mha.mun.ca/) in St. John's, Newfoundland and Labrador.
+**Maritime History Workshops is on pause for Fall 2026**. We have been offering free maritime history programming for five years, so we are taking a brief break. We plan to resume workshops in the Winter of 2027 and the call will be posted here and distributed via maritime history networks.
 
-Our program runs concurrently with the academic year and in the past we have met once a month for topics on a yearly theme. We are hosted by the MHA on [Webex](https://www.webex.com/downloads.html).
-
- Maritime History Workshops has been offering free programming for five years, so for _Fall 2026, MHW will pause_ so that we can take a break. We plan to resume workshops in the Winter of 2027 and the call will be posted here and distributed via maritime history networks.
-
- _For Winter 2027, we are interested in exploring digital archives and databases._ Any ideas or feedback can be sent to [infomarworkshops@gmail.com](mailto:infomarworkshops@gmail.com).
+ For Winter 2027, **we are interested in exploring digital archives and databases**. Any ideas or feedback can be sent to [infomarworkshops@gmail.com](mailto:infomarworkshops@gmail.com).
 
 **Our hosts**
 
-The [Maritime History Archive](https://mha.mun.ca/) of Memorial University of Newfoundland. See below for other events of this kind the archive has hosted online.
+We work in partnership with the [Maritime History Archive](https://mha.mun.ca/) in St. John's, Newfoundland and Labrador and use the digital meeting client [Webex](https://www.webex.com/downloads.html). See below for other events the MHA and MHW have jointly organized.
 
 **We are**
 
@@ -40,4 +36,4 @@ Your message will reach us at [infomarworkshops@gmail.com](mailto:infomarworksho
 - [Postcolonial Use Roundtable](https://crewagreementworkshop.github.io/exploring_crew_agreements/postcolonial), March 2022
 - [Unsettling Maritime Orthodoxies](https://maritimeworkshops.com/orthodoxies/), Fall 2023 & Winter 2024
 - [New Horizons for Emerging Scholars in Maritime History](https://maritimeworkshops.com/newhorizons/), Fall 2024 & Winter 2025
-- [We're All Maritime Historians Now - Or Are We?](https://maritimeworkshops.com/allmaritime/), Fall 2025
+- [We're All Maritime Historians Now - Or Are We?](https://maritimeworkshops.com/allmaritime/), Fall 2025 & Winter 2026
