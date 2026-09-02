@@ -16,9 +16,9 @@ We work in partnership with the [Maritime History Archive](https://mha.mun.ca/) 
 
 Our program runs concurrently with the academic year and in the past we have met once a month for topics on a yearly theme. We are hosted by the MHA on [Webex](https://www.webex.com/downloads.html).
 
-Plans for the 2026-2027 academic year are on-going and the call for participation will go out in late July or early August. The call will be posted here and distributed via maritime history networks. Any ideas or feedback can be sent to [infomarworkshops@gmail.com](mailto:infomarworkshops@gmail.com).
+ Maritime History Workshops has been offering free programming for five years, so for _Fall 2026, MHW will pause_ so that we can take a break. We plan to resume workshops in the Winter of 2027 and the call will be posted here and distributed via maritime history networks.
 
-_Our latest program, [We're All Maritime Historians Now - Or Are We?](https://maritimeworkshops.com/allmaritime/), has concluded._
+ _For Winter 2027, we are interested in exploring digital archives and databases._ Any ideas or feedback can be sent to [infomarworkshops@gmail.com](mailto:infomarworkshops@gmail.com).
 
 **Our hosts**
 
