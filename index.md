@@ -8,6 +8,10 @@ banner:
   height: '500px'
 ---
 
+# NOTICE: Maritime History Archive Outage
+
+Due to a recent internet outage at Memorial University of Newfoundland, the website of the Maritime History Archive (MHA) is down until further notice. If you are looking for information on the Crew Agreement collection, visit the [Crew List Index](https://www.crewlist.org.uk/). Otherwise, please contact [mha@mun.ca](mha@mun.ca) for inquiries about the collection.
+
 # Maritime History Workshops
 
 We are a group of three maritime historians who wish to provide a forum for emerging and new scholars of maritime history to meet and discuss ideas, share their research, and benefit from advice of senior researchers, maritime specialists, museum and archival researchers, and journal editors.

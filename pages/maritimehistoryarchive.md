@@ -1,6 +1,6 @@
 ---
 layout: page
-title: About the Maritime History Archive
+showtitle: False
 permalink: /maritimehistoryarchive/
 banner:
   collection: exploring_crew_agreements
@@ -9,7 +9,13 @@ banner:
   height: '500px'
 ---
 
-The [Maritime History Archive](https://mha.mun.ca) was established at Memorial University of Newfoundland in order to host the bulk of the British Government's Registrar General of Shipping and Seamen records, specifically the Crew Agreements and Official Logs created by the Merchant Shipping Act. These records contain information about ships and the seafarers employed on them. In tandem with the Official Logs, which contain details self-reported by the officers about the voyage such as fights, desertions, disease, injury, medical treatment, and death records, these records give historians and family history researchers an incredibly rich source of information on lives of working men and women in merchant shipping at the height of Britain's imperial and economic reach.
+# NOTICE: Maritime History Archive Outage
+
+Due to a recent internet outage at Memorial University of Newfoundland, the website of the Maritime History Archive (MHA) is down until further notice. If you are looking for information on the Crew Agreement collection, visit the [Crew List Index](https://www.crewlist.org.uk/). Otherwise, please contact [mha@mun.ca](mha@mun.ca) for inquiries about the collection.
+
+## About the Maritime History Archive
+
+The __Maritime History Archive__ was established at Memorial University of Newfoundland in order to host the bulk of the British Government's Registrar General of Shipping and Seamen records, specifically the Crew Agreements and Official Logs created by the Merchant Shipping Act. These records contain information about ships and the seafarers employed on them. In tandem with the Official Logs, which contain details self-reported by the officers about the voyage such as fights, desertions, disease, injury, medical treatment, and death records, these records give historians and family history researchers an incredibly rich source of information on lives of working men and women in merchant shipping at the height of Britain's imperial and economic reach.
 
 The RGSS records at the MHA were formerly housed in a government archive in the Port of London, near the Tower Bridge and the customs office for the city. In the early months of World War II, British officials made plans to move all large collections of official papers and cultural artefacts out of the city where possible in anticipation of the Blitz. The RGSS records were taken to an aircraft hanger in Hayes, Middlesex. This portion of the collection up to 1939 contained 29,593 boxes or 8,000 square feet of floor space.
 
@@ -22,8 +28,6 @@ Currently, the MHA holds Crew Agreements and Official Logs from the period betwe
 In addition to this central collection, the Maritime History Archive has become a major archive of Newfoundland and Labrador shipping, merchant, and fisheries records. The collection holds physical copies of many Newfoundland newspapers, the accounts and journals of major and minor merchant firms in operation in the colony, the records of the Fisherman's Protective Union, papers relating to the Cod Moratorium, and an extensive collection of photographs, maps, and charts.
 
 We are very grateful and proud to work with the archivists at the MHA and thank them so much for their time and assistance with Maritime History Workshops.
-
-For more information about the creation of MHA, the history of the RGSS records, and their arrival and use in Newfoundland, visit More Than a List of Crew: [A History of the Agreements](https://mha.mun.ca/mha/mlc/toolkit/history/) and [Archiving the Agreements](https://mha.mun.ca/mha/mlc/toolkit/archiving/).
 
 ### Making contact
 
